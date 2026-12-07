@@ -1,0 +1,20 @@
+{
+  "name": "rpi5_drv8825",
+  "package": "RPI5_DRV8825",
+  "version": "1.0.0",
+  "title": "مكتبة rpi5_drv8825 — مكتبة RPI5_DRV8825 للغة APL للغة APL",
+  "description": "مكتبة RPI5_DRV8825 للغة APL. كلمات عربية للغة APL تلف حزمة RPI5_DRV8825.",
+  "entry": "rpi5_drv8825_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "RPI5_DRV8825"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rpi5_drv8825"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rpi5_drv8825"
+}
